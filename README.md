@@ -1,15 +1,69 @@
+<h1 align="center">Hi 👋, I'm Fadel Albaaj</h1>
+<h3 align="center">Computer Science Student | Java & C++ Developer | Problem Solver</h3>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Fadel ALbaaj) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Fadel Albaaj) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Fadel Albaaj) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Fadel Albaaj&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Fadel Albaaj&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Fadel Albaaj&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  Passionate about algorithms, data structures, and building desktop applications.<br/>
+  Currently improving my skills in software design, OOP, and competitive problem solving.
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Fadel Albaaj&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🧠 What I'm focusing on
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Desktop Applications (Java Swing)
+- Problem Solving & Complexity Analysis
+- Clean Code & Software Architecture
+
+---
+
+### 🛠 Languages and Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Swing-4B8BBE?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OOP-007ACC?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Algorithms-6A1B9A?style=for-the-badge"/>
+</p>
+
+---
+
+### 🚀 Current Projects
+
+- 📦 Inventory / Product Management System (Java + Swing)
+- 📊 Product demand analysis tools
+- 🧮 Algorithm & Complexity practice implementations in Java & C++
+
+---
+
+### 📚 What I'm learning now
+
+- Advanced algorithms
+- Better software architecture
+- Writing clean, maintainable code
+
+---
+
+### 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+</p>
+
+---
+
+### 🤝 Connect with me
+
+<p>
+  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-12100E?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
+
+---
+
+<p align="center">
+  💡 “First, solve the problem. Then, write the code.”
+</p>
